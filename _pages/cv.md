@@ -9,50 +9,34 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
-
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* 06/2019 - present: HPC/GPU Software Consultant
+  * Shift Invert Ltd.
+* 09/2014 - 06/2019: Associate Professor, Department of Applied Mathematics
+  * University of Washington.
+* 06/2012 - 03/2017: Technical Consultant
+  * CMSoft, Inc.
+* 09/2008 - 09/2014: Assistant Professor, Department of Applied Mathematics
+  * University of Washington.
+* 11/2009 - 10/2010: Visiting Assistant Professor, Department of Aeronautics & Astronautics
+  * Stanford University.
+* 02/2003 - 08/2008: Limited-Term Employee
+  * Sandia National Laboratories.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Education
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* 1999-2002: Ph.D. in Aerospace Engineering Sciences, University of Colorado.
+* 1998-1999: D.E.A. in Numerical Analysis, Université of Paris VI.
+* 1996-1999: Diploma of Engineering, Ecole Nationale des Ponts et Chaussées.
+* 1993-1996: Diploma of Engineering, Ecole Polytechnique.
 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
+    
 Teaching
 ======
   <ul>{% for post in site.teaching reversed %}
