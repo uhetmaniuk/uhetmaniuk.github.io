@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Ulrich Hetmaniuk"
   pronouns         : # example: "she/her"  
-  bio              : # example "Short biography for the left-hand sidebar"
+  bio              : " " # example "Short biography for the left-hand sidebar"
   location         : "Philadelphia, PA"
   employer         : "Shift-Invert Ltd"
   uri              : # URL
