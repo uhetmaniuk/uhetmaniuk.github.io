@@ -29,6 +29,7 @@
 /* Teaching */
 .teaching-table { font-size: $type-size-5; }
 .teaching-table__code { white-space: nowrap; font-weight: 600; }
+.teaching-table__note { color: var(--global-text-color-light); }
 
 /* Portfolio */
 .portfolio-intro { font-size: $type-size-5; }

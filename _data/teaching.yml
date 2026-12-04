@@ -6,6 +6,7 @@
 #   level:  "Undergraduate" | "Graduate"
 #   terms:  "Winter 2015, Winter 2016"   (optional — leave out if you don't want dates)
 #   url:    "https://..."                (optional — course page or materials)
+#   note:   "no longer offered"          (optional — shown in small text after the title)
 
 - institution: "University of Washington — Department of Applied Mathematics"
   years: "2008–2019"
@@ -16,6 +17,10 @@
     - code: "AMATH 352"
       title: "Applied Linear Algebra and Numerical Analysis"
       level: "Undergraduate"
+    - code: "AMATH 567"
+      title: "Functional Analysis with Applications"
+      level: "Graduate"
+      note: "no longer offered"
     - code: "AMATH 581"
       title: "Scientific Computing"
       level: "Graduate"

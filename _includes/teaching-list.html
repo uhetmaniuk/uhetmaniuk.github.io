@@ -13,7 +13,7 @@ Usage: include teaching-list.html  or include teaching-list.html heading="h3"
 {%- for c in inst.courses -%}
 <tr>
 <td class="teaching-table__code">{{ c.code }}</td>
-<td>{%- if c.url -%}<a href="{{ c.url }}">{{ c.title }}</a>{%- else -%}{{ c.title }}{%- endif -%}</td>
+<td>{%- if c.url -%}<a href="{{ c.url }}">{{ c.title }}</a>{%- else -%}{{ c.title }}{%- endif -%}{%- if c.note %} <small class="teaching-table__note">({{ c.note }})</small>{%- endif -%}</td>
 <td>{{ c.level }}</td>
 {%- if with_terms -%}<td>{{ c.terms }}</td>{%- endif -%}
 </tr>
