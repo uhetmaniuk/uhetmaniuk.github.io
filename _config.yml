@@ -91,7 +91,7 @@ publication_category:
   journal:
     title: 'Journal Articles'
   conference:
-    title: 'Conference Proceedings'
+    title: 'Refereed Proceedings'
   chapter:
     title: 'Book Chapters'
   report:

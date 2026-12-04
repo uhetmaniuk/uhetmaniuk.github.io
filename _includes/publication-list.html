@@ -5,7 +5,7 @@ include publication-list.html heading="h3"  (CV page)
 {% endcomment %}
 {%- assign pub_heading = include.heading | default: "h2" -%}
 {%- assign me = site.author.pub_name | default: site.author.name -%}
-{%- assign all_pubs = site.data.publications | sort: "year" | reverse -%}
+{%- assign all_pubs = site.data.publications -%}
 {%- for category in site.publication_category -%}
 {%- assign pubs = all_pubs | where: "type", category[0] -%}
 {%- if pubs.size > 0 -%}

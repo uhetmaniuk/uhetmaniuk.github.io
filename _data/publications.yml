@@ -1,6 +1,7 @@
 # Publications — one entry per item. The Publications page and the CV
 # group entries by `type` (order and headings are set by
-# `publication_category` in _config.yml) and sort them newest first.
+# `publication_category` in _config.yml). Keep entries in the order you want
+# them shown (newest first); new papers go at the top.
 #
 # Fields (only type, year, authors, title, venue are required):
 #   type:     journal | conference | chapter | report | thesis
@@ -25,6 +26,7 @@
   venue: "Multiscale Modeling & Simulation"
   details: "20(2), 798–834"
   doi: "10.1137/21M1444151"
+  arxiv: "2109.00990"
 
 - type: journal
   year: 2016
@@ -33,3 +35,378 @@
   venue: "IEEE Electron Device Letters"
   details: "37(9), 1242–1245"
   doi: "10.1109/LED.2016.2595522"
+
+- type: journal
+  year: 2016
+  authors: "Y. Zhao, U. Hetmaniuk, S. Patil, J. Qi, and M. P. Anantram"
+  title: "Nested dissection solver for transport in 3D nano-electronic devices"
+  venue: "Journal of Computational Electronics"
+  details: "15, 708–720"
+  doi: "10.1007/s10825-015-0778-x"
+
+- type: journal
+  year: 2015
+  authors: "Y. Zhao, Z. Wan, X. Xu, S. Patil, U. Hetmaniuk, and M. P. Anantram"
+  title: "Negative differential resistant in boron nitride graphene heterostructures: physical mechanisms and size scaling analysis"
+  venue: "Scientific Reports"
+  details: "5, Article 10712"
+  doi: "10.1038/srep10712"
+
+- type: journal
+  year: 2015
+  authors: "A. Heinlein, U. Hetmaniuk, A. Klawonn, and O. Rheinbach"
+  title: "The approximate component mode synthesis special finite element method in two dimensions: parallel implementation and numerical results"
+  venue: "Journal of Computational and Applied Mathematics"
+  details: "289, 116–133"
+  doi: "10.1016/j.cam.2015.02.053"
+
+- type: journal
+  year: 2015
+  authors: "Y. Wu and U. Hetmaniuk"
+  title: "Adaptive training of local reduced bases for unsteady incompressible Navier–Stokes flows"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "103, 183–204"
+  doi: "10.1002/nme.4883"
+
+- type: journal
+  year: 2015
+  authors: "D. Amsallem and U. Hetmaniuk"
+  title: "A posteriori error estimators for linear reduced order models using Krylov-based integrators"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "102, 1238–1261"
+  doi: "10.1002/nme.4753"
+
+- type: journal
+  year: 2015
+  authors: "U. Hetmaniuk, D. Ji, Y. Zhao, and M. P. Anantram"
+  title: "A reduced-order method for coherent transport using Green functions"
+  venue: "IEEE Transactions on Electron Devices"
+  details: "62, 736–742"
+  doi: "10.1109/TED.2015.2395420"
+
+- type: journal
+  year: 2014
+  authors: "U. Hetmaniuk and A. Klawonn"
+  title: "Error estimates for a two-dimensional special finite element method based on component mode synthesis"
+  venue: "Electronic Transactions on Numerical Analysis"
+  details: "41, 109–132"
+  url: "http://etna.mcs.kent.edu/volumes/2011-2020/vol41/abstract.php?vol=41&pages=109-132"
+
+- type: journal
+  year: 2014
+  authors: "D. Amsallem and U. Hetmaniuk"
+  title: "Error estimates for Galerkin reduced-order models of the semi-discrete wave equation"
+  venue: "ESAIM: Mathematical Modelling and Numerical Analysis"
+  details: "48(1), 135–163"
+  doi: "10.1051/m2an/2013099"
+
+- type: journal
+  year: 2013
+  authors: "U. Hetmaniuk, Y. Zhao, and M. P. Anantram"
+  title: "A nested dissection approach to modeling transport in nanodevices: algorithms and applications"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "95(7), 587–607"
+  doi: "10.1002/nme.4518"
+
+- type: journal
+  year: 2013
+  authors: "U. Hetmaniuk, R. Tezaur, and C. Farhat"
+  title: "An adaptive scheme for a class of interpolatory model reduction methods for frequency response problems"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "93, 1109–1124"
+  doi: "10.1002/nme.4436"
+
+- type: journal
+  year: 2012
+  authors: "U. Hetmaniuk, R. Tezaur, and C. Farhat"
+  title: "Review and assessment of interpolatory model order reduction methods for frequency response structural dynamics and acoustics problems"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "90, 1636–1662"
+  doi: "10.1002/nme.4271"
+
+- type: journal
+  year: 2011
+  authors: "U. Hetmaniuk and H. Liu"
+  title: "On acoustic cloaking devices by transformation media and their simulation"
+  venue: "SIAM Journal on Applied Mathematics"
+  details: "70, 2996–3021"
+  doi: "10.1137/090771077"
+
+- type: journal
+  year: 2011
+  authors: "U. Hetmaniuk and P. Knupp"
+  title: "A mesh optimization algorithm to decrease the maximum interpolation error of linear triangular finite elements"
+  venue: "Engineering with Computers"
+  details: "27, 3–15"
+  doi: "10.1007/s00366-010-0176-8"
+
+- type: journal
+  year: 2010
+  authors: "U. Hetmaniuk and R. Lehoucq"
+  title: "Special finite element methods based on component mode synthesis techniques"
+  venue: "ESAIM: Mathematical Modelling and Numerical Analysis"
+  details: "44, 401–420"
+  pdf: "http://www.hetmaniuk.net/Site/Publications_files/Hetmaniuk_SFEM.pdf"
+
+- type: journal
+  year: 2009
+  authors: "P. Avery, C. Farhat, and U. Hetmaniuk"
+  title: "A Padé-based factorization-free algorithm for identifying the eigenvalues missed by a generalized symmetric eigensolver"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "79(2), 239–252"
+  doi: "10.1002/nme.2572"
+
+- type: journal
+  year: 2009
+  authors: "C. Baker, U. Hetmaniuk, R. Lehoucq, and H. Thornquist"
+  title: "Anasazi software for the numerical solution of large-scale eigenvalue problems"
+  venue: "ACM Transactions on Mathematical Software"
+  details: "36(3), Article 13"
+  doi: "10.1145/1527286.1527287"
+
+- type: journal
+  year: 2008
+  authors: "U. Hetmaniuk and P. Knupp"
+  title: "Local anisotropic interpolation error estimates based on directional derivatives along edges"
+  venue: "SIAM Journal on Numerical Analysis"
+  details: "47(1), 575–595"
+  doi: "10.1137/060666524"
+
+- type: journal
+  year: 2008
+  authors: "M. Medvinsky, E. Turkel, and U. Hetmaniuk"
+  title: "Local absorbing boundary conditions for elliptical shaped boundaries"
+  venue: "Journal of Computational Physics"
+  details: "227, 8254–8267"
+  doi: "10.1016/j.jcp.2008.05.010"
+
+- type: journal
+  year: 2007
+  authors: "U. Hetmaniuk"
+  title: "Stability estimates for a class of Helmholtz problems"
+  venue: "Communications in Mathematical Sciences"
+  details: "5, 665–678"
+  url: "http://projecteuclid.org/euclid.cms/1188405673"
+
+- type: journal
+  year: 2007
+  authors: "U. Hetmaniuk"
+  title: "A Rayleigh quotient minimization algorithm based on algebraic multigrid"
+  venue: "Numerical Linear Algebra with Applications"
+  details: "14, 563–580"
+  doi: "10.1002/nla.545"
+
+- type: journal
+  year: 2007
+  authors: "T. F. Walsh, G. M. Reese, and U. Hetmaniuk"
+  title: "Explicit a posteriori error estimates for eigenvalue analysis of heterogeneous elastic structures"
+  venue: "Computer Methods in Applied Mechanics and Engineering"
+  details: "196, 3614–3623"
+  doi: "10.1016/j.cma.2006.10.036"
+
+- type: journal
+  year: 2006
+  authors: "U. Hetmaniuk and R. Lehoucq"
+  title: "Uniform accuracy of eigenpairs from a shift-invert Lanczos method"
+  venue: "SIAM Journal on Matrix Analysis and Applications"
+  details: "28, 927–948"
+  doi: "10.1137/050629288"
+
+- type: journal
+  year: 2006
+  authors: "U. Hetmaniuk and R. Lehoucq"
+  title: "Basis selection in LOBPCG"
+  venue: "Journal of Computational Physics"
+  details: "218, 324–332"
+  doi: "10.1016/j.jcp.2006.02.007"
+
+- type: journal
+  year: 2006
+  authors: "P. Arbenz, M. Bečka, R. Geus, U. Hetmaniuk, and T. Mengotti"
+  title: "On a parallel multilevel preconditioned Maxwell eigensolver"
+  venue: "Parallel Computing"
+  details: "32, 157–165"
+  doi: "10.1016/j.parco.2005.06.005"
+
+- type: journal
+  year: 2005
+  authors: "P. Arbenz, U. Hetmaniuk, R. Lehoucq, and R. Tuminaro"
+  title: "A comparison of eigensolvers for large-scale 3D modal analysis using AMG-preconditioned iterative methods"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "64, 204–236"
+  doi: "10.1002/nme.1365"
+
+- type: journal
+  year: 2004
+  authors: "E. Turkel, C. Farhat, and U. Hetmaniuk"
+  title: "Improved accuracy for the Helmholtz equation in unbounded domains"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "59, 1963–1988"
+  doi: "10.1002/nme.882"
+
+- type: journal
+  year: 2003
+  authors: "C. Farhat, I. Harari, and U. Hetmaniuk"
+  title: "The discontinuous enrichment method for multiscale analysis"
+  venue: "Computer Methods in Applied Mechanics and Engineering"
+  details: "192, 3195–3210"
+  doi: "10.1016/S0045-7825(03)00344-X"
+
+- type: journal
+  year: 2003
+  authors: "I. Harari, C. Farhat, and U. Hetmaniuk"
+  title: "Multiple-stencil dispersion analysis of the Lagrange multipliers in a discontinuous Galerkin method for the Helmholtz equation"
+  venue: "Journal of Computational Acoustics"
+  details: "11, 239–254"
+  doi: "10.1142/S0218396X03001894"
+
+- type: journal
+  year: 2003
+  authors: "U. Hetmaniuk and C. Farhat"
+  title: "A finite element-based fictitious domain decomposition method for the fast solution of partially axisymmetric sound-hard acoustic scattering problems"
+  venue: "Finite Elements in Analysis and Design"
+  details: "39, 707–725"
+  doi: "10.1016/S0168-874X(03)00055-6"
+
+- type: journal
+  year: 2003
+  authors: "C. Farhat, I. Harari, and U. Hetmaniuk"
+  title: "A discontinuous Galerkin method with Lagrange multipliers for the solution of Helmholtz problems in the mid-frequency regime"
+  venue: "Computer Methods in Applied Mechanics and Engineering"
+  details: "192, 1389–1419"
+  doi: "10.1016/S0045-7825(02)00646-1"
+
+- type: journal
+  year: 2003
+  authors: "U. Hetmaniuk and C. Farhat"
+  title: "A fictitious domain decomposition method for the solution of partially axisymmetric acoustic scattering problems – Part II: Neumann boundary conditions"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "58, 63–81"
+  doi: "10.1002/nme.758"
+
+- type: journal
+  year: 2002
+  authors: "C. Farhat and U. Hetmaniuk"
+  title: "A fictitious domain decomposition method for the solution of partially axisymmetric acoustic scattering problems – Part I: Dirichlet boundary conditions"
+  venue: "International Journal for Numerical Methods in Engineering"
+  details: "54, 1309–1332"
+  doi: "10.1002/nme.461"
+
+- type: journal
+  year: 2001
+  authors: "M. Lesoinne, M. Sarkis, U. Hetmaniuk, and C. Farhat"
+  title: "A linearized method for the frequency analysis of fluid/structure interaction problems in all flow regimes"
+  venue: "Computer Methods in Applied Mechanics and Engineering"
+  details: "190, 3121–3146"
+  doi: "10.1016/S0045-7825(00)00385-6"
+
+- type: conference
+  year: 2020
+  authors: "D. Littlewood, R. Jones, N. Morales, J. Plews, U. Hetmaniuk, and J. Lifflander"
+  title: "Hierarchical parallelism for transient solid mechanics simulations"
+  venue: "14th WCCM-ECCOMAS Congress, Paris"
+  url: "https://www.scipedia.com/public/Littlewood_et_al_2021a"
+
+- type: conference
+  year: 2012
+  authors: "C. Farhat, R. Tezaur, and U. Hetmaniuk"
+  title: "Recent developments in high-performance computational vibro-acoustics in the medium frequency regime"
+  venue: "Internoise 2012 / ASME NCAD Meeting, New York City, August 19–22"
+
+- type: conference
+  year: 2011
+  authors: "M. Johnson and U. Hetmaniuk"
+  title: "Spectrum and dispersion analyses for a special finite element discretization based on component mode synthesis"
+  venue: "10th International Conference on Mathematical and Numerical Aspects of Waves, Vancouver, BC"
+
+- type: conference
+  year: 2011
+  authors: "C. Farhat, U. Hetmaniuk, and R. Tezaur"
+  title: "A simple adaptive scheme for a class of interpolatory model reduction methods for frequency response problems"
+  venue: "10th International Conference on Mathematical and Numerical Aspects of Waves, Vancouver, BC"
+
+- type: conference
+  year: 2008
+  authors: "U. Hetmaniuk and P. Knupp"
+  title: "A mesh optimization algorithm to decrease the maximum error in finite element computations"
+  venue: "Proceedings of the 17th International Meshing Roundtable (R. Garimella, ed.), Springer"
+  details: "pp. 533–550"
+
+- type: conference
+  year: 2007
+  authors: "U. Hetmaniuk and R. Lehoucq"
+  title: "Multilevel methods for eigenspace computations in structural dynamics"
+  venue: "Domain Decomposition Methods in Science and Engineering, LNCSE 55, Springer"
+  details: "pp. 103–114"
+
+- type: conference
+  year: 2005
+  authors: "P. Arbenz, M. Bečka, R. Geus, U. Hetmaniuk, and T. Mengotti"
+  title: "Parallel Maxwell eigensolver using Trilinos software framework"
+  venue: "Parallel Numerics '05 (M. Vajteršic, R. Trobec, P. Zinterhof, A. Uhl, eds.)"
+  details: "pp. 25–34"
+
+- type: conference
+  year: 2005
+  authors: "P. Arbenz, M. Bečka, R. Geus, and U. Hetmaniuk"
+  title: "Towards a parallel multilevel preconditioned Maxwell eigensolver"
+  venue: "PARA'04: Workshop on the State-of-the-Art in Scientific Computing, LNCS 3732, Springer"
+  details: "pp. 831–838"
+  pdf: "http://www.inf.ethz.ch/~arbenz/para04.pdf"
+
+- type: conference
+  year: 2002
+  authors: "U. Hetmaniuk and C. Farhat"
+  title: "A blended fictitious/real domain decomposition method for partially axisymmetric exterior Helmholtz problems with Dirichlet boundary conditions"
+  venue: "Recent Developments in Domain Decomposition Methods (L. Pavarino, A. Toselli, eds.), LNCSE 23, Springer"
+  details: "pp. 1–26"
+
+- type: conference
+  year: 2001
+  authors: "C. Farhat and U. Hetmaniuk"
+  title: "A Helmholtz solver for partially axisymmetric sound-soft scatterers"
+  venue: "2nd European Conference on Computational Mechanics, Kraków, Poland, June 26–29"
+
+- type: conference
+  year: 2000
+  authors: "N. Gmati, C. Farhat, and U. Hetmaniuk"
+  title: "An efficient substructuring method for analyzing acoustics in a concentric hole-cavity resonator"
+  venue: "5th International Conference on Mathematical and Numerical Aspects of Wave Propagation, Santiago de Compostela, Spain"
+  details: "pp. 817–821"
+
+- type: conference
+  year: 1999
+  authors: "U. Hetmaniuk and C. Farhat"
+  title: "A fictitious domain decomposition method for high-frequency acoustic scattering problems"
+  venue: "12th International Conference on Domain Decomposition Methods, Chiba, Japan"
+  details: "pp. 365–372"
+
+- type: conference
+  year: 1999
+  authors: "C. Farhat, U. Hetmaniuk, and D. Rixen"
+  title: "An efficient substructuring method for analyzing structures with major axisymmetric components"
+  venue: "40th AIAA/ASME/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference, St. Louis, MO (AIAA Paper 99-1283)"
+  details: "pp. 832–837"
+
+- type: report
+  year: 2009
+  authors: "D. Segalman, C. Dohrmann, R. Lehoucq, and U. Hetmaniuk"
+  title: "Final report LDRD Project 105816: Model reduction of large dynamic systems with localized nonlinearities"
+  venue: "Sandia National Laboratories"
+  details: "SAND2009-096862"
+  pdf: "http://prod.sandia.gov/techlib/access-control.cgi/2009/096862.pdf"
+
+- type: report
+  year: 2008
+  authors: "U. Hetmaniuk and P. Knupp"
+  title: "Mesh optimization algorithms to decrease the linear interpolation error"
+  venue: "Sandia National Laboratories"
+  details: "SAND2008-5367"
+
+- type: report
+  year: 2005
+  authors: "T. Walsh, G. Reese, and U. Hetmaniuk"
+  title: "Explicit a posteriori error estimates for eigenvalue analysis of heterogeneous elastic structures"
+  venue: "Sandia National Laboratories"
+  details: "SAND2005-4237"
+  pdf: "https://cfwebprod.sandia.gov/cfdocs/CCIM/docs/SAND2005-4237.pdf"
