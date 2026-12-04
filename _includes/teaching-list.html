@@ -1,0 +1,23 @@
+{% comment %}
+Teaching table from _data/teaching.yml.
+Usage: include teaching-list.html  or include teaching-list.html heading="h3" 
+{% endcomment %}
+{%- assign t_heading = include.heading | default: "h2" -%}
+{%- for inst in site.data.teaching -%}
+<{{ t_heading }} class="pub-section">{{ inst.institution }}{%- if inst.years %} <small>({{ inst.years }})</small>{%- endif -%}</{{ t_heading }}>
+{%- if inst.courses and inst.courses.size > 0 -%}
+<table class="teaching-table">
+<thead><tr><th>Course</th><th>Title</th><th>Level</th><th>Terms</th></tr></thead>
+<tbody>
+{%- for c in inst.courses -%}
+<tr>
+<td class="teaching-table__code">{{ c.code }}</td>
+<td>{%- if c.url -%}<a href="{{ c.url }}">{{ c.title }}</a>{%- else -%}{{ c.title }}{%- endif -%}</td>
+<td>{{ c.level }}</td>
+<td>{{ c.terms }}</td>
+</tr>
+{%- endfor -%}
+</tbody>
+</table>
+{%- endif -%}
+{%- endfor -%}

@@ -5,12 +5,4 @@ permalink: /teaching/
 author_profile: true
 ---
 
-{% if site.author.ratemyprofessors %}
-  <div class="wordwrap">You can find some teaching reviews on <a href="{{site.author.ratemyprofessors}}">my Rate My Professors profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% include teaching-list.html %}

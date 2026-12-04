@@ -1,0 +1,30 @@
+{% comment %}
+Compact publication list from _data/publications.yml, grouped by type.
+Usage: include publication-list.html             (Publications page)
+include publication-list.html heading="h3"  (CV page)
+{% endcomment %}
+{%- assign pub_heading = include.heading | default: "h2" -%}
+{%- assign me = site.author.pub_name | default: site.author.name -%}
+{%- assign all_pubs = site.data.publications | sort: "year" | reverse -%}
+{%- for category in site.publication_category -%}
+{%- assign pubs = all_pubs | where: "type", category[0] -%}
+{%- if pubs.size > 0 -%}
+<{{ pub_heading }} id="{{ category[0] }}" class="pub-section">{{ category[1].title }}</{{ pub_heading }}>
+<ol class="pub-list">
+{%- for p in pubs -%}
+<li class="pub">
+<span class="pub__authors">{{ p.authors | replace: me, "<strong>__ME__</strong>" | replace: "__ME__", me }}</span>.
+<span class="pub__title">{{ p.title }}</span>.
+<em class="pub__venue">{{ p.venue }}</em>{%- if p.details -%}, {{ p.details }}{%- endif -%}, {{ p.year }}.
+{%- if p.doi or p.arxiv or p.pdf or p.url or p.code -%}<span class="pub__links">
+{%- if p.doi -%}<a href="https://doi.org/{{ p.doi }}">DOI</a>{%- endif -%}
+{%- if p.arxiv -%}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{%- endif -%}
+{%- if p.pdf -%}<a href="{%- if p.pdf contains '://' -%}{{ p.pdf }}{%- else -%}{{ p.pdf | relative_url }}{%- endif -%}">PDF</a>{%- endif -%}
+{%- if p.url -%}<a href="{{ p.url }}">Link</a>{%- endif -%}
+{%- if p.code -%}<a href="{{ p.code }}">Code</a>{%- endif -%}
+</span>{%- endif -%}
+</li>
+{%- endfor -%}
+</ol>
+{%- endif -%}
+{%- endfor -%}

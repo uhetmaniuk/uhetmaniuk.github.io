@@ -1,0 +1,21 @@
+{% comment %}
+One project card. Expects `project` (an item of the portfolio collection).
+Front matter used: title, summary, tech (list), role, repo, docs, links (list of {label, url}).
+{% endcomment %}
+{%- assign project = include.project | default: project -%}
+<article class="project-card">
+<h2 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
+{%- if project.role -%}<p class="project-card__role">{{ project.role }}</p>{%- endif -%}
+{%- if project.summary -%}<p class="project-card__summary">{{ project.summary | markdownify | remove: "<p>" | remove: "</p>" }}</p>{%- endif -%}
+{%- if project.tech -%}
+<ul class="project-card__tech">
+{%- for t in project.tech -%}<li>{{ t }}</li>{%- endfor -%}
+</ul>
+{%- endif -%}
+<p class="project-card__links">
+{%- if project.repo -%}<a href="{{ project.repo }}"><i class="fab fa-github" aria-hidden="true"></i> Repository</a>{%- endif -%}
+{%- if project.docs -%}<a href="{{ project.docs }}"><i class="fas fa-book" aria-hidden="true"></i> Docs</a>{%- endif -%}
+{%- for l in project.links -%}<a href="{{ l.url }}">{{ l.label }}</a>{%- endfor -%}
+<a href="{{ project.url | relative_url }}">Details →</a>
+</p>
+</article>

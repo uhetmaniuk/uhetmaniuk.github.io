@@ -1,0 +1,22 @@
+# Teaching — grouped by institution, one row per course.
+#
+# Fields per course (only code and title are required):
+#   code:   "AMATH 301"
+#   title:  "Beginning Scientific Computing"
+#   level:  "Undergraduate" | "Graduate"
+#   terms:  "Winter 2015, Winter 2016"
+#   url:    "https://..."      course page or materials (optional)
+#
+# Replace the commented example below with your courses.
+
+- institution: "University of Washington — Department of Applied Mathematics"
+  years: "2008–2019"
+  courses: []
+    # - code: "AMATH ###"
+    #   title: "Course title"
+    #   level: "Graduate"
+    #   terms: "Autumn 2015, Autumn 2016"
+
+# - institution: "Stanford University — Department of Aeronautics & Astronautics"
+#   years: "2009–2010"
+#   courses: []

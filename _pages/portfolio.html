@@ -5,10 +5,16 @@ permalink: /portfolio/
 author_profile: true
 ---
 
-{% include base_path %}
+<p class="portfolio-intro">
+Selected software projects and libraries. I take on consulting work in HPC and GPU numerical
+software through <strong>{{ site.author.employer }}</strong> — sparse direct and iterative solvers,
+eigensolvers, finite element codes, and porting/optimizing existing codes for GPUs.
+{%- if site.author.email %} Contact: <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.{% endif %}
+</p>
 
-
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+{%- assign projects = site.portfolio | sort: "order", "last" -%}
+<div class="project-grid">
+{%- for project in projects -%}
+{% include portfolio-card.html project=project %}
+{%- endfor -%}
+</div>

@@ -38,13 +38,12 @@ Skills
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-    
+<div markdown="0">
+{% include publication-list.html heading="h3" %}
+</div>
+
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+<div markdown="0">
+{% include teaching-list.html heading="h3" %}
+</div>

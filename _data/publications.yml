@@ -1,0 +1,35 @@
+# Publications — one entry per item. The Publications page and the CV
+# group entries by `type` (order and headings are set by
+# `publication_category` in _config.yml) and sort them newest first.
+#
+# Fields (only type, year, authors, title, venue are required):
+#   type:     journal | conference | chapter | report | thesis
+#   year:     2022
+#   authors:  "A. Author, U. Hetmaniuk, and B. Author"   (your name is bolded automatically)
+#   title:    "Paper title"
+#   venue:    "Journal or conference name"
+#   details:  "20(2), 798–834"          volume(issue), pages
+#   doi:      "10.1137/21M1444151"      bare DOI, no https://doi.org/
+#   arxiv:    "2101.01234"
+#   pdf:      "/files/paper.pdf"        or a full URL
+#   url:      "https://..."             any other link
+#   code:     "https://github.com/..."
+#
+# Tip: scripts/bib2yaml.py converts a BibTeX export (e.g. from Google Scholar)
+# into entries in this format.
+
+- type: journal
+  year: 2022
+  authors: "F. Legoll, P. L. Rothé, C. Le Bris, and U. Hetmaniuk"
+  title: "An MsFEM approach enriched using Legendre polynomials"
+  venue: "Multiscale Modeling & Simulation"
+  details: "20(2), 798–834"
+  doi: "10.1137/21M1444151"
+
+- type: journal
+  year: 2016
+  authors: "Y. Zhao, Z. Wan, U. Hetmaniuk, and M. P. Anantram"
+  title: "Negative differential resistance in graphene boron nitride heterostructure controlled by twist and phonon-scattering"
+  venue: "IEEE Electron Device Letters"
+  details: "37(9), 1242–1245"
+  doi: "10.1109/LED.2016.2595522"
