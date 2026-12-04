@@ -4,19 +4,24 @@
 #   code:   "AMATH 301"
 #   title:  "Beginning Scientific Computing"
 #   level:  "Undergraduate" | "Graduate"
-#   terms:  "Winter 2015, Winter 2016"
-#   url:    "https://..."      course page or materials (optional)
-#
-# Replace the commented example below with your courses.
+#   terms:  "Winter 2015, Winter 2016"   (optional — leave out if you don't want dates)
+#   url:    "https://..."                (optional — course page or materials)
 
 - institution: "University of Washington — Department of Applied Mathematics"
   years: "2008–2019"
-  courses: []
-    # - code: "AMATH ###"
-    #   title: "Course title"
-    #   level: "Graduate"
-    #   terms: "Autumn 2015, Autumn 2016"
-
-# - institution: "Stanford University — Department of Aeronautics & Astronautics"
-#   years: "2009–2010"
-#   courses: []
+  courses:
+    - code: "AMATH 301"
+      title: "Beginning Scientific Computing"
+      level: "Undergraduate"
+    - code: "AMATH 352"
+      title: "Applied Linear Algebra and Numerical Analysis"
+      level: "Undergraduate"
+    - code: "AMATH 581"
+      title: "Scientific Computing"
+      level: "Graduate"
+    - code: "AMATH 583"
+      title: "High-Performance Scientific Computing"
+      level: "Graduate"
+    - code: "AMATH 584"
+      title: "Applied Linear Algebra and Introductory Numerical Analysis"
+      level: "Graduate"
