@@ -11,7 +11,7 @@ Anasazi is the eigensolver package of [Trilinos](https://trilinos.github.io). It
 block eigensolvers for large-scale sparse eigenvalue problems behind abstract
 operator and multivector interfaces, so the same solvers run on any linear-algebra backend.
 
-**My role:** co-designed and implemented the package while at Sandia National Laboratories (2003–2008).
+I contributed to the original version of the package while at Sandia National Laboratories (2003–2008).
 
 **Reference:** C. G. Baker, U. Hetmaniuk, R. B. Lehoucq, and H. K. Thornquist,
 "Anasazi software for the numerical solution of large-scale eigenvalue problems,"
