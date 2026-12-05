@@ -14,6 +14,6 @@ written in terms of virtual entities rather than ranks or threads, and *vt* mana
 location, so they can be migrated between processors. This makes automatic dynamic load
 balancing possible with little change to the application.
 
-**My role:** minor contributor to the code base.
+**My role:** minor contributor to the examples and the documentation.
 
 Documentation: [darma-tasking.github.io](https://darma-tasking.github.io/docs/html/index.html)
